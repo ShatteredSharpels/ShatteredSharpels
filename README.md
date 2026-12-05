@@ -8,5 +8,5 @@
 <br><p> check other socials for more info . on hiatus due to being extremely busy
 </p>
 </details>
-</p> <br><a href="https://shatteredsharpels.straw.page/".>ＳＴＲＡＷ</a> . <a href="https://pronouns.cc/@ShatteredSharpels">ＰＲ.ＮＳ</a> . <a href="https://shatteredsharpels.atabook.org/".>新ＢＯＯＫ</a> <div align="center">  <a href="https://guns.lol/shatteredsharpel">ＧＵＮＳ</a> . <a href="https://colormytree.me/2026/01KBFJ3TYRQQDFZH7T1R4JDH6Z">TREE</a> <br></div>
+</p> <br><a href="https://shatteredsharpels.straw.page/".>ＳＴＲＡＷ</a> . <a href="https://pronouns.cc/@ShatteredSharpels">ＰＲ.ＮＳ</a> . <a href="https://shatteredsharpels.atabook.org/".>新ＢＯＯＫ</a> <div align="center">  <a href="https://guns.lol/shatteredsharpel">ＧＵＮＳ</a> . <a href="https://colormytree.me/2026/01KBFJ3TYRQQDFZH7T1R4JDH6Z">ＴＲＥＥ</a> <br></div>
 </br>
